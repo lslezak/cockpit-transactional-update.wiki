@@ -9,7 +9,9 @@ Let's collect the missing features and ideas here.
 
 ## Ideas
 
-- ...
+- [ ] Make the `Install patches` button more dynamic 
+  
+  - https://github.com/lslezak/cockpit-transactional-update/pull/3#issuecomment-726711998
 
 ## Questions
 
